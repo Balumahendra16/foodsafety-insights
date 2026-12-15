@@ -1,0 +1,5 @@
+feature,missing,reason
+days_since_previous_visit,7597,structural for each establishment's first recorded visit
+previous_initial_score,18031,structural for non-initial visits and the first initial visit; no prior initial score exists
+earlier_poor_initials,10451,structural on re-inspection/pre-permit rows because history flags are defined on cycle-initial rows
+repeat_offender,10451,structural on re-inspection/pre-permit rows because the as-of flag is defined on cycle-initial rows

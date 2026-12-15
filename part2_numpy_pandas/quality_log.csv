@@ -1,0 +1,22 @@
+table,issue,rows_affected,planned_handling
+establishments,borough spelling/case/aliases,32,canonical map; missing/Missing -> Unknown
+establishments,cuisine spelling/case/synonyms,223,map 36 canonical cuisines; blanks -> Unknown
+establishments,ZIP format repair candidates,453,"repair ZIP+4, O/0 and lost leading zero"
+establishments,invalid or blank ZIP,117,retain as missing; no geographic imputation
+establishments,ZIP prefix conflicts with borough,94,retain and flag; do not infer a correction
+establishments,blank permit_date,153,preserve as missing; not used in score analysis
+inspections,mixed date formats,15728,parse six explicit formats; M/D/YYYY is month-first
+inspections,placeholder 1900 / not-yet-inspected rows,55,remove placeholder rows
+inspections,duplicate inspection IDs,444,keep first row per canonical numeric ID
+inspections,same est/date/type under another ID,190,keep first tuple; remove the second ID's violations
+inspections,orphan establishment IDs,11,drop visit absent from register
+inspections,inspection type case/slash variants,6,standardize to three canonical types
+inspections,action capitalization/space variants,12,standardize the action labels
+inspections,blank/text/negative/fractional/>100 scores,696,recompute where all codes are known
+inspections,plausible score differs from points,244,point sum wins when lookup coverage is complete
+inspections,missing/inconsistent/pending grades,14,normalize pending/N; derive blank grade and retain flag
+violations,orphan inspection IDs,25,drop after visit cleaning
+violations,duplicate violation IDs,0,drop duplicate ID if present; none expected
+violations,code case/spacing variants,2083,strip and uppercase
+violations,unknown code 99Z,253,preserve as UNK with unknown points/criticality
+violations,blank/unrecognized critical flags,1482,lookup table is authoritative; unknown remains unknown

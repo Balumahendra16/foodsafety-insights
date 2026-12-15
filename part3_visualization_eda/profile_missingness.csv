@@ -1,0 +1,7 @@
+column,missing,percent,interpretation
+score,10,0.03150697879580327,source/unknown-code gap or unresolved score
+recorded_score,696,2.192885724187908,source/unknown-code gap or unresolved score
+days_since_previous_visit,7597,23.935851791171743,structural because no earlier visit exists or history feature is defined only for cycle-initial rows
+previous_initial_score,18031,56.81023346671288,structural because no earlier visit exists or history feature is defined only for cycle-initial rows
+earlier_poor_initials,10451,32.927943539493995,structural because no earlier visit exists or history feature is defined only for cycle-initial rows
+repeat_offender,10451,32.927943539493995,structural because no earlier visit exists or history feature is defined only for cycle-initial rows
